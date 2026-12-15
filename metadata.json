@@ -1,0 +1,6 @@
+{
+  "name": "Visual Cinematography Analysis",
+  "description": "Browser-based cinematography analysis that measures colour, luminance and contrast and provides framing guides and downloadable reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
